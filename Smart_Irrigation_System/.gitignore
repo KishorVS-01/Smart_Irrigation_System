@@ -1,0 +1,14 @@
+# Secrets - never commit
+secrets.h
+
+# Arduino build output
+build/
+*.bin
+*.elf
+*.hex
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
